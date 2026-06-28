@@ -105,7 +105,6 @@ Processor Design** at the International Institute of Information Technology,
 Bangalore (IIIT-B), 2024. The full design write-ups for both assignments are in
 [`docs/`](docs/).
 
-> If this was a team project, list your collaborators here so credit is clear.
 
 ## License
 
